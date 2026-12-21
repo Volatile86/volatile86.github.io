@@ -1,80 +1,126 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Why Capitalism is Just Slavery</title>
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <style>
+        :root {
+            --cyber-teal: #42BFAF;
+            --cyber-teal-hover: #35A99B;
+            --background: #000000;
+        }
+
         body {
-            background-color: #000000;
-            color: #00FF00;
+            background-color: var(--background);
+            color: var(--cyber-teal);
             font-family: 'IBM Plex Mono', monospace;
             margin: 0;
             padding: 0;
             display: flex;
             justify-content: center;
             align-items: center;
-            height: 100vh;
+            min-height: 100vh;
         }
+
         .container {
             text-align: center;
             padding: 20px;
         }
+
         h1 {
             font-size: 2em;
             text-shadow: 2px 2px 4px #000000;
         }
+
         p {
             font-size: 1.2em;
             text-shadow: 1px 1px 2px #000000;
         }
+
         ol {
             list-style-type: upper-roman;
             list-style-position: inside;
             font-size: 1.2em;
             text-shadow: 1px 1px 2px #000000;
         }
+
         li {
             margin-bottom: 10px;
         }
+
         button {
             padding: 10px 20px;
             font-size: 1em;
-            background-color: #00FF00;
+            background-color: var(--cyber-teal);
             color: #000000;
             border: none;
             border-radius: 5px;
             cursor: pointer;
         }
+
         button:hover {
-            background-color: #00CC00;
+            background-color: var(--cyber-teal-hover);
         }
+
+        button a {
+            color: #000000;
+            text-decoration: none;
+        }
+
+        .closing-paragraph {
+            color: #f97316;
+        }
+
         @media (max-width: 640px) {
             h1 {
                 font-size: 1.5em;
             }
+
             p {
                 font-size: 1em;
             }
+
             ol {
                 font-size: 1em;
             }
         }
     </style>
 </head>
-<body class="bg-black text-green-500 font-mono flex justify-center items-center h-screen">
+<body>
     <div class="container">
-        <button class="mb-4"><a href="home.html">Continue to SHOCK.THE.SYSTEM.</a></button>
-        <h1>Why Capitalism is Just Slavery</h1>
-        <p>Capitalism, often called a system of freedom and prosperity, is actually a system of exploitation and oppression. It's where a few control the means of production, and most people are reduced to wage slaves.</p>
+        <button class="mb-4">
+            <a href="index.html">Continue to SHOCK.THE.SYSTEM.</a>
+        </button>
+
+        <h1>Why Capitalism is Just Slavery (Or how I learned to stop worrying and fuck the haters)</h1>
+
+        <p>
+            Capitalism, often called a system of freedom and prosperity, is actually a system of exploitation and oppression. It's where a few control the means of production, and most people are reduced to wage slaves.
+        </p>
+
         <ol>
             <li><strong>Exploitation of Labor:</strong> Workers are paid less than what their work is worth. For example, a factory worker might produce goods worth $100 but only get paid $10.</li>
             <li><strong>Debt-Based Economy:</strong> Capitalism relies on debt. People borrow money to buy things, but the cost of living keeps rising, making it hard to pay off the debt.</li>
             <li><strong>Monopolies and Oligopolies:</strong> A few big companies control most of the market. They charge high prices and make huge profits at the expense of many people.</li>
             <li><strong>Inequality and Poverty:</strong> Capitalism leads to inequality. The rich get richer, while the poor get poorer. This creates a cycle of poverty and inequality.</li>
         </ol>
-        <p>These are just a few examples of how capitalism is a form of slavery. It exploits the majority for the benefit of the few. We need a system based on equality, cooperation, and mutual respect. Only then can we truly achieve freedom and prosperity for all.</p>
+
+        <p>
+            These are just a few examples of how capitalism is a form of slavery. It exploits the majority for the benefit of the few. We need a system based on equality, cooperation, and mutual respect. Only then can we truly achieve freedom and prosperity for all.
+        </p>
+
+        <h1 class="mt-5">WHERE.DO.WE.GO.FROM.HERE.</h1>
+
+        <p>
+            As AI continues to advance, the oligarchs will no longer need wage slaves to survive. This raises disturbing questions about the future of work and the potential for a new form of exploitation. Where does that leave us, and what does this mean for the future of humanity?
+        </p>
+
+        <p class="closing-paragraph">
+            We need to forget the old paradigms of Capitalism. We also need to forget the words Communism and Socialism because the mere mention of the words has been soiled by years of endless capitalist propaganda. We need to move forward to a new system for a new world... together.
+        </p>
     </div>
 </body>
 </html>
